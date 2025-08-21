@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Los Bros FFL</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo-container">
+      <img src="images/Los-Bros-Cursive-2.png" alt="Los Bros FFL Logo" class="logo-img">
+    </div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <nav id="nav-menu">
+      <ul>
+        <li><a href="#seasons">Seasons</a></li>
+        <li><a href="#announcements">Announcements</a></li>
+        <li><a href="#members">Members</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Landing Section -->
+  <main>
+    <section class="feed">
+      <h1>Welcome to Los Bros FFL</h1>
+      <p>Your hub for seasons, announcements, and member updates.</p>
+
+      <div class="feed-grid">
+        <div class="feed-card" id="seasons">
+          <h2>Seasons</h2>
+          <p>View past and current fantasy football seasons with stats and highlights.</p>
+        </div>
+        <div class="feed-card" id="announcements">
+          <h2>Announcements</h2>
+          <p>Stay up to date with league news and upcoming events.</p>
+        </div>
+        <div class="feed-card" id="members">
+          <h2>Members</h2>
+          <p>Meet the members of Los Bros FFL and check team profiles.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("nav-menu").classList.toggle("active");
+    }
+  </script>
+
+</body>
+</html>
